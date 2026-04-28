@@ -103,8 +103,8 @@ smart-city-platform/
 │       └── 📂 features/           # Auth, Dashboard, Issues, Notifications, Admin
 │
 └── 📂 docs/
-    ├── 📂 database/               # SQL schema + demo seed data
-    └── 📂 screenshots/            # UI screenshots (10 pages)
+    ├── 📂 database/               # SQL schema 
+    └── 📂 screenshots/            # UI screenshots 
 ```
 
 ---
@@ -202,11 +202,8 @@ Start **XAMPP** → Start **Apache** and **MySQL**
 Open **phpMyAdmin** (`http://localhost/phpmyadmin`) → SQL tab → run:
 
 ```sql
--- Creates all 4 databases
-source docs/database/schema/init.sql
-
--- Inserts 20 realistic issues, notifications, and audit logs
-source docs/database/schema/demo_data.sql
+-- Creates all 4 databases and their tables
+source docs/database/schema.sql
 ```
 
 ### 2️⃣ Backend — Start Services in Order
@@ -362,19 +359,6 @@ Token:
 | Danger | `#ef4444` |
 | Display font | **Syne** (700, 800) |
 | Body font | **DM Sans** (300–600) |
-
----
-
-## 📊 Demo Data Summary
-
-The seed dataset (`demo_data.sql`) includes:
-
-- **20 realistic city issues** across all 8 categories and 4 Tunisian cities
-- **6 resolved** issues with admin notes and resolution timestamps
-- **4 in-progress** issues with assigned moderator
-- **3 under review**, **6 pending**, **1 rejected**
-- **22 notifications** distributed across all 4 users
-- **21 audit log entries** covering status updates, rejections, and role changes
 
 ---
 
