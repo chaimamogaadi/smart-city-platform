@@ -1,0 +1,43 @@
+# ─── Java / Maven ────────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+.mvn/
+mvnw
+mvnw.cmd
+
+# ─── Node / Angular ──────────────────────────────────────────────
+node_modules/
+dist/
+.angular/
+*.tsbuildinfo
+
+# ─── IDE ─────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+.vs/
+
+# ─── Environment / Secrets ───────────────────────────────────────
+*.env
+application-prod.yml
+application-secrets.yml
+*.p12
+*.jks
+
+# ─── OS ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Spring Boot ─────────────────────────────────────────────────
+spring-shell.log
